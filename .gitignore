@@ -1,0 +1,15 @@
+build/
+dumps/
+*.zip
+*.log
+*.dll
+*.pdb
+*.obj
+.cache/
+mods/DrunkenGoddess1v1/bacchus_dump.txt
+mods/DrunkenGoddess1v1/trace.log
+mods/DrunkenGoddess1v1/ipc_in.jsonl
+mods/DrunkenGoddess1v1/ipc_out.jsonl
+__pycache__/
+*.pyc
+.vscode/
